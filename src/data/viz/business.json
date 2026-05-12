@@ -1,0 +1,144 @@
+{
+  "option_rankings": [
+    {
+      "option": "Option 3",
+      "score": 3.787837837837838
+    },
+    {
+      "option": "Option 4",
+      "score": 3.3499999999999996
+    },
+    {
+      "option": "Option 8",
+      "score": 3.3445945945945947
+    },
+    {
+      "option": "Option 6",
+      "score": 3.312162162162162
+    },
+    {
+      "option": "Option 7",
+      "score": 3.3013513513513515
+    },
+    {
+      "option": "Option 2",
+      "score": 3.2648648648648653
+    },
+    {
+      "option": "Option 5",
+      "score": 3.141891891891892
+    },
+    {
+      "option": "Option 1",
+      "score": 3.0067567567567566
+    },
+    {
+      "option": "Option 9",
+      "score": 2.9472972972972973
+    },
+    {
+      "option": "Option 10",
+      "score": 2.8202702702702704
+    }
+  ],
+  "top3_counts": {
+    "Option 1": 38,
+    "Option 2": 51,
+    "Option 3": 101,
+    "Option 4": 40,
+    "Option 5": 31,
+    "Option 6": 59,
+    "Option 7": 42,
+    "Option 8": 40,
+    "Option 9": 23,
+    "Option 10": 19
+  },
+  "variants": {
+    "Variant A (Premium)": {
+      "options": [
+        "Option 3",
+        "Option 7",
+        "Option 9"
+      ],
+      "style": "Premium, distinctive, brand-focused",
+      "target": "Premium Seekers (Cluster 0)",
+      "key_features": [
+        "Premium visual appeal",
+        "Brand heritage symbols",
+        "Quality cues",
+        "Sophisticated color palette"
+      ]
+    },
+    "Variant B (Value)": {
+      "options": [
+        "Option 2",
+        "Option 6",
+        "Option 8"
+      ],
+      "style": "Practical, ingredient-focused, approachable",
+      "target": "Value Connoisseurs (Cluster 1)",
+      "key_features": [
+        "Real ingredient images",
+        "Cat imagery",
+        "Taste appeal",
+        "Clear benefit communication"
+      ]
+    }
+  },
+  "recommendations": [
+    {
+      "title": "Dual-Variant Launch Strategy",
+      "desc": "Launch both Variant A and Variant B to capture both customer segments identified by KMeans clustering.",
+      "priority": "High"
+    },
+    {
+      "title": "Shelf Differentiation",
+      "desc": "Use Variant A for premium retail channels and Variant B for mass-market channels to maximize shelf impact.",
+      "priority": "High"
+    },
+    {
+      "title": "Ingredient Transparency",
+      "desc": "Feature real ingredient images on packaging as pkg_ingredient_image is a top driver of purchase influence.",
+      "priority": "Medium"
+    },
+    {
+      "title": "Visual Score Optimization",
+      "desc": "Invest in packaging visual design as pkg_visual_score is the #1 predictor of packaging influence.",
+      "priority": "High"
+    },
+    {
+      "title": "Eco-Friendly Messaging",
+      "desc": "Incorporate eco-friendly packaging cues as it ranks in top features for both clusters.",
+      "priority": "Medium"
+    }
+  ],
+  "playbook": {
+    "phase1": {
+      "name": "Market Entry",
+      "timeline": "Month 1-2",
+      "actions": [
+        "Launch dual-variant packaging in key Thai retailers",
+        "Deploy digital campaigns targeting both segments",
+        "Monitor purchase influence metrics"
+      ]
+    },
+    "phase2": {
+      "name": "Growth",
+      "timeline": "Month 3-4",
+      "actions": [
+        "Optimize packaging based on sales data",
+        "A/B test packaging elements",
+        "Expand distribution channels"
+      ]
+    },
+    "phase3": {
+      "name": "Scale",
+      "timeline": "Month 5-6",
+      "actions": [
+        "Scale winning variant combinations",
+        "Develop segment-specific promotions",
+        "Build brand loyalty programs"
+      ]
+    }
+  }
+}

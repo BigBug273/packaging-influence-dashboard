@@ -1,0 +1,364 @@
+{
+  "model_comparison": {
+    "Logistic Regression": {
+      "Accuracy": 0.5333,
+      "Precision": 0.7143,
+      "Recall": 0.5,
+      "F1": 0.5882,
+      "AUC_ROC": 0.555
+    },
+    "Random Forest": {
+      "Accuracy": 0.7,
+      "Precision": 0.7391,
+      "Recall": 0.85,
+      "F1": 0.7907,
+      "AUC_ROC": 0.535
+    },
+    "XGBoost": {
+      "Accuracy": 0.6667,
+      "Precision": 0.75,
+      "Recall": 0.75,
+      "F1": 0.75,
+      "AUC_ROC": 0.605
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "pkg_visual_score",
+      "importance": 0.04876026611573263
+    },
+    {
+      "feature": "overall_pkg_sensitivity",
+      "importance": 0.03464678674638325
+    },
+    {
+      "feature": "opt8_avg",
+      "importance": 0.027822681874980115
+    },
+    {
+      "feature": "pkg_ingredient_image",
+      "importance": 0.027275145142440817
+    },
+    {
+      "feature": "pkg_premium",
+      "importance": 0.025375983602405894
+    },
+    {
+      "feature": "opt3_avg",
+      "importance": 0.025338100104053504
+    },
+    {
+      "feature": "opt1_avg",
+      "importance": 0.024196599535239907
+    },
+    {
+      "feature": "factor_natural_ingredients",
+      "importance": 0.02347316191162235
+    },
+    {
+      "feature": "opt9_avg",
+      "importance": 0.023452291813758953
+    },
+    {
+      "feature": "opt7_avg",
+      "importance": 0.0210778650517661
+    },
+    {
+      "feature": "opt5_avg",
+      "importance": 0.0180851187043201
+    },
+    {
+      "feature": "pkg_eco_friendly",
+      "importance": 0.017495644054276834
+    },
+    {
+      "feature": "opt4_avg",
+      "importance": 0.015763648941866368
+    },
+    {
+      "feature": "opt8_tasty",
+      "importance": 0.015725212007660465
+    },
+    {
+      "feature": "factor_quality_score",
+      "importance": 0.01541975423585685
+    },
+    {
+      "feature": "opt4_tasty",
+      "importance": 0.015343529629966142
+    },
+    {
+      "feature": "pkg_trust_score",
+      "importance": 0.01533658569882277
+    },
+    {
+      "feature": "opt3_distinctive",
+      "importance": 0.015110394651551786
+    },
+    {
+      "feature": "opt10_avg",
+      "importance": 0.014293153117141424
+    },
+    {
+      "feature": "opt7_want_buy",
+      "importance": 0.014162870750964278
+    }
+  ],
+  "feature_columns": [
+    "factor_natural_ingredients",
+    "factor_imported_ingredients",
+    "factor_tasty",
+    "factor_foreign_product",
+    "factor_brand_fame",
+    "pkg_premium",
+    "pkg_cat_image",
+    "pkg_food_image",
+    "pkg_ingredient_image",
+    "pkg_eco_friendly",
+    "pkg_origin_symbol",
+    "pkg_benefit_symbol",
+    "pkg_guarantee",
+    "opt1_want_buy",
+    "opt1_distinctive",
+    "opt1_premium",
+    "opt1_tasty",
+    "opt1_suits_me",
+    "opt2_want_buy",
+    "opt2_distinctive",
+    "opt2_premium",
+    "opt2_tasty",
+    "opt2_suits_me",
+    "opt3_want_buy",
+    "opt3_distinctive",
+    "opt3_premium",
+    "opt3_tasty",
+    "opt3_suits_me",
+    "opt4_want_buy",
+    "opt4_distinctive",
+    "opt4_premium",
+    "opt4_tasty",
+    "opt4_suits_me",
+    "opt5_want_buy",
+    "opt5_distinctive",
+    "opt5_premium",
+    "opt5_tasty",
+    "opt5_suits_me",
+    "opt6_want_buy",
+    "opt6_distinctive",
+    "opt6_premium",
+    "opt6_tasty",
+    "opt6_suits_me",
+    "opt7_want_buy",
+    "opt7_distinctive",
+    "opt7_premium",
+    "opt7_tasty",
+    "opt7_suits_me",
+    "opt8_want_buy",
+    "opt8_distinctive",
+    "opt8_premium",
+    "opt8_tasty",
+    "opt8_suits_me",
+    "opt9_want_buy",
+    "opt9_distinctive",
+    "opt9_premium",
+    "opt9_tasty",
+    "opt9_suits_me",
+    "opt10_want_buy",
+    "opt10_distinctive",
+    "opt10_premium",
+    "opt10_tasty",
+    "opt10_suits_me",
+    "age",
+    "img_pref_ภาพการ์ตูน หรือลายเส้น",
+    "img_pref_ภาพแมวจริง หรือแมวสมจริง (AI)",
+    "img_pref_ได้ทั้งสองแบบ หากถูกใจ",
+    "gender_ชาย",
+    "gender_หญิง",
+    "gender_อื่นๆ",
+    "marital_มีแฟนแต่ยังไม่แต่งงาน",
+    "marital_หย่าร้าง/เป็นม่าย",
+    "marital_แต่งงานแล้ว",
+    "marital_โสด ไม่มีแฟน",
+    "meaning_boss",
+    "meaning_child",
+    "meaning_companion_healing",
+    "meaning_family",
+    "meaning_friend",
+    "meaning_other",
+    "meaning_pet",
+    "breed_american_shorthair",
+    "breed_british_shorthair",
+    "breed_exotic",
+    "breed_mainecoon",
+    "breed_mixed_stray",
+    "breed_munchkin",
+    "breed_other",
+    "breed_persian",
+    "breed_ragdoll",
+    "breed_scottish_fold",
+    "breed_thai",
+    "brand_allwell",
+    "brand_betagro",
+    "brand_buzz",
+    "brand_cheershare",
+    "brand_friskies",
+    "brand_hero_cat",
+    "brand_justino",
+    "brand_kativa",
+    "brand_king_cat",
+    "brand_mekko",
+    "brand_mixed_generic",
+    "brand_monchou",
+    "brand_oliver",
+    "brand_other",
+    "brand_perfecta",
+    "brand_petheria",
+    "brand_pramy",
+    "brand_projen",
+    "brand_purino",
+    "brand_solid_gold",
+    "brand_taste_wild",
+    "brand_whiskas",
+    "brand_wills",
+    "brand_you_o",
+    "top3_opt1",
+    "top3_opt2",
+    "top3_opt3",
+    "top3_opt4",
+    "top3_opt5",
+    "top3_opt6",
+    "top3_opt7",
+    "top3_opt8",
+    "top3_opt9",
+    "top3_opt10",
+    "factor_health_score",
+    "factor_quality_score",
+    "pkg_visual_score",
+    "pkg_trust_score",
+    "opt1_avg",
+    "opt2_avg",
+    "opt3_avg",
+    "opt4_avg",
+    "opt5_avg",
+    "opt6_avg",
+    "opt7_avg",
+    "opt8_avg",
+    "opt9_avg",
+    "opt10_avg",
+    "overall_pkg_sensitivity"
+  ],
+  "target_dist": {
+    "influenced": 99,
+    "not_influenced": 49,
+    "influenced_pct": 66.9,
+    "not_influenced_pct": 33.1
+  },
+  "confusion_matrix": {
+    "labels": [
+      "No Influence",
+      "Influence"
+    ],
+    "matrix": [
+      [
+        4,
+        6
+      ],
+      [
+        3,
+        17
+      ]
+    ]
+  },
+  "core_features": {
+    "factor_natural_ingredients": {
+      "label": "Natural Ingredients Importance",
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "factor_imported_ingredients": {
+      "label": "Imported Ingredients Importance",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "factor_tasty": {
+      "label": "Taste Importance",
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "factor_foreign_product": {
+      "label": "Foreign Product Importance",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "factor_brand_fame": {
+      "label": "Brand Fame Importance",
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "pkg_premium": {
+      "label": "Premium Packaging Importance",
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "pkg_cat_image": {
+      "label": "Cat Image on Package",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "pkg_food_image": {
+      "label": "Food Image on Package",
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "pkg_ingredient_image": {
+      "label": "Ingredient Image on Package",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "pkg_eco_friendly": {
+      "label": "Eco-Friendly Package",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "pkg_origin_symbol": {
+      "label": "Origin Symbol on Package",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "pkg_benefit_symbol": {
+      "label": "Benefit Symbol on Package",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    "pkg_guarantee": {
+      "label": "Guarantee on Package",
+      "min": 1,
+      "max": 5,
+      "default": 4
+    },
+    "age": {
+      "label": "Age Group",
+      "min": 1,
+      "max": 4,
+      "default": 2,
+      "options": {
+        "1": "18-29",
+        "2": "30-39",
+        "3": "40-49",
+        "4": "50+"
+      }
+    }
+  }
+}

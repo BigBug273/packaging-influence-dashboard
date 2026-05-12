@@ -1,0 +1,9 @@
+{
+  "name": "ml-service",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "server": "python3 server.py",
+    "start": "python3 server.py"
+  }
+}

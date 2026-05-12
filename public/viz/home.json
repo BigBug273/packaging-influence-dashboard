@@ -1,0 +1,61 @@
+{
+  "metrics": {
+    "total_respondents": 148,
+    "total_features": 141,
+    "packaging_influence_rate": 66.8918918918919,
+    "num_clusters": 2,
+    "best_model": "Random Forest",
+    "best_f1": 0.7907,
+    "num_packaging_options": 10
+  },
+  "factor_averages": {
+    "factor_natural_ingredients": 4.263513513513513,
+    "factor_imported_ingredients": 3.2432432432432434,
+    "factor_tasty": 4.4324324324324325,
+    "factor_foreign_product": 3.1554054054054053,
+    "factor_brand_fame": 4.0608108108108105
+  },
+  "packaging_dist": {
+    "influenced": 99,
+    "not_influenced": 49
+  },
+  "workflow": [
+    {
+      "step": 1,
+      "title": "Data Collection",
+      "desc": "Survey of 148 Thai cat owners on packaging preferences"
+    },
+    {
+      "step": 2,
+      "title": "Preprocessing",
+      "desc": "Encoding categorical variables, creating derived features (141 features)"
+    },
+    {
+      "step": 3,
+      "title": "Unsupervised Learning",
+      "desc": "KMeans clustering + PCA to identify customer segments"
+    },
+    {
+      "step": 4,
+      "title": "Supervised Learning",
+      "desc": "Random Forest, XGBoost, Logistic Regression for packaging influence prediction"
+    },
+    {
+      "step": 5,
+      "title": "Business Insights",
+      "desc": "Actionable campaign recommendations based on ML findings"
+    }
+  ],
+  "option_averages": {
+    "Option 1": 3.0067567567567566,
+    "Option 2": 3.2648648648648653,
+    "Option 3": 3.787837837837838,
+    "Option 4": 3.3499999999999996,
+    "Option 5": 3.141891891891892,
+    "Option 6": 3.312162162162162,
+    "Option 7": 3.3013513513513515,
+    "Option 8": 3.3445945945945947,
+    "Option 9": 2.9472972972972973,
+    "Option 10": 2.8202702702702704
+  }
+}

@@ -1,0 +1,84 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model PredictionRecord {
+  id                    String   @id @default(cuid())
+  prediction            Int      // 0 or 1
+  predictionLabel       String   // "Influenced" or "Not Influenced"
+  probabilityYes        Float    // RF probability
+  probabilityNo         Float
+  confidence            Float    @default(0)
+  xgboostProbabilityYes Float    @default(0)
+  lrProbabilityYes      Float    @default(0)
+  variantRecommendation String   @default("")
+  businessInsight       String   @default("")
+  premiumScore          Float    @default(0)
+
+  // Cluster info from unsupervised
+  clusterId             Int      @default(-1)
+  persona               String   @default("")
+  personaThai           String   @default("")
+  personaSummary        String   @default("")
+
+  // Input snapshot as JSON strings
+  factorValues          String   @default("{}") // JSON
+  pkgValues             String   @default("{}") // JSON
+  optValues             String   @default("{}") // JSON
+  top3Selected          String   @default("[]") // JSON array
+  age                   String   @default("1")
+  gender                String   @default("")
+  marital               String   @default("")
+  meaning               String   @default("")
+  breed                 String   @default("")
+  brand                 String   @default("")
+  imgPref               String   @default("")
+  featureVector         String   @default("{}") // Full 141-feature vector JSON
+
+  // Engineered features
+  pkgVisualScore        Float    @default(0)
+  pkgTrustScore         Float    @default(0)
+  factorHealthScore     Float    @default(0)
+  factorQualityScore    Float    @default(0)
+  overallPkgSensitivity Float    @default(0)
+
+  createdAt             DateTime @default(now())
+
+  @@map("prediction_records")
+}
+
+model Preset {
+  id          String   @id @default(cuid())
+  name        String
+  description String   @default("")
+
+  // Input snapshot as JSON strings
+  factorValues String   @default("{}") // JSON
+  pkgValues    String   @default("{}") // JSON
+  optValues    String   @default("{}") // JSON
+  top3Selected String   @default("[]") // JSON array
+  age          String   @default("1")
+  gender       String   @default("")
+  marital      String   @default("")
+  meaning      String   @default("")
+  breed        String   @default("")
+  brand        String   @default("")
+  imgPref      String   @default("")
+
+  isBuiltin    Boolean  @default(false)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@map("presets")
+}

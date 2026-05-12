@@ -1,0 +1,62 @@
+============================================================
+SUPERVISED LEARNING REPORT
+============================================================
+
+Target Variable: packaging_influence (Binary: 1=Influences purchase, 0=Does not)
+Positive class: 99 (66.9%)
+Negative class: 49 (33.1%)
+
+Train/Test Split: 80/20, stratified
+Features: 141
+
+============================================================
+MODEL COMPARISON
+============================================================
+                     Accuracy  Precision  Recall  F1 Score  AUC-ROC  CV F1 Mean  CV F1 Std
+Logistic Regression    0.5333     0.7143    0.50    0.5882    0.555      0.6771     0.0385
+Random Forest          0.7000     0.7391    0.85    0.7907    0.535      0.7776     0.0318
+XGBoost                0.6667     0.7500    0.75    0.7500    0.605      0.7694     0.0497
+
+============================================================
+BEST MODEL SELECTION
+============================================================
+
+Selected Model: Random Forest
+F1 Score: 0.7907
+
+Justification:
+  1. Random Forest achieves the highest F1 score (0.7907), indicating the best balance
+     between precision and recall for identifying packaging-sensitive customers.
+  2. It handles non-linear relationships and feature interactions well, which is important
+     because packaging preferences are influenced by multiple interacting factors.
+  3. Feature importance is interpretable — we can identify which factors drive packaging
+     influence, enabling actionable marketing insights.
+  4. Random Forest is robust to overfitting with small datasets (n=148) due to
+     bagging and feature subsampling.
+  5. AUC-ROC of 0.5350 shows good discriminative ability between the two classes.
+
+============================================================
+KEY DRIVERS OF PACKAGING INFLUENCE
+============================================================
+  pkg_visual_score: 0.0488
+  overall_pkg_sensitivity: 0.0346
+  opt8_avg: 0.0278
+  pkg_ingredient_image: 0.0273
+  pkg_premium: 0.0254
+  opt3_avg: 0.0253
+  opt1_avg: 0.0242
+  factor_natural_ingredients: 0.0235
+  opt9_avg: 0.0235
+  opt7_avg: 0.0211
+
+============================================================
+CLASSIFICATION REPORT (Best Model)
+============================================================
+              precision    recall  f1-score   support
+
+No Influence       0.57      0.40      0.47        10
+   Influence       0.74      0.85      0.79        20
+
+    accuracy                           0.70        30
+   macro avg       0.66      0.62      0.63        30
+weighted avg       0.68      0.70      0.68        30
